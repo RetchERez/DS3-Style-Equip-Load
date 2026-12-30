@@ -6,6 +6,8 @@ Dark Souls 3 equip load limits (30% / 70%) for Dark Souls Remastered, offline on
 
 **[Download v1.0](https://github.com/RetchERez/DS3-Style-Equip-Load/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/darksoulsremastered/mods/1640) · [Legal notice](LEGAL.md)
 
+![DS3-Style Equip Load](images/screenshot-1.jpg)
+
 You need your own copy of Dark Souls Remastered. The game is not included.
 
 ---
